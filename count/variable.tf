@@ -55,3 +55,13 @@ variable "cidr_block" {
       type = list
       default = ["0.0.0.0/0"] 
 }
+
+variable "fruits" {
+    type = list(string)
+    default = [ "apple", "banana", "apple", "jackfruit" ]
+}
+
+variable "fruits_set" {
+    type = set(string)
+    default = [ "apple", "banana", "apple", "jackfruit" ]
+}
